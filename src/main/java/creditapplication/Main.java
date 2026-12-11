@@ -5,7 +5,7 @@ public class Main {
 
     public static void main(String[] args) {
 
-        System.out.println("Project: Credit Application Management System");
+        System.out.println("Project: Credit Card Application Management System");
 
         System.out.println("Status: Initial project structure created successfully.");
 
