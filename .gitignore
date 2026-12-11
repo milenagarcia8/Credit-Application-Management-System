@@ -1,0 +1,16 @@
+
+# Compiled Java files
+out/
+build/
+*.class
+
+# macOS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+
