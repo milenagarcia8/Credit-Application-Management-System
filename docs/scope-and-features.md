@@ -8,6 +8,7 @@ Sort applications
 
 //Extra feature
 Keep track of status changes
+Keep history of application status changes
 
 //Project limit
 IT will not connect to real banks 
@@ -22,3 +23,9 @@ Add customers
 Change application status 
 Sort applications
 Run without errors
+
+//Success criteria
+View applications
+Search and sort applications
+Change applications status
+run without errors
