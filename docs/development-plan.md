@@ -31,4 +31,4 @@ Test program and fix erros
 //Possible problems
 -Coding problems- fix coding when it occurs
 -Time- working on project step by step
--Data problems- use fake information for testing
+-Data problems- use fake information for testings
