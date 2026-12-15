@@ -32,3 +32,11 @@ Test program and fix erros
 -Coding problems- fix coding when it occurs
 -Time- working on project step by step
 -Data problems- use fake information for testings
+
+//risks
+coding errors
+Data problems
+
+//Solutions
+Fix errors
+Use fake data
