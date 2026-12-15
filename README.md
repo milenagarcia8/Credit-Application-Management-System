@@ -46,3 +46,6 @@ Compile and run the Main.java class from the project root.
 ## Author
 
 Milena Garcia
+
+## AI use disclosure
+AI helped me with project planning, and brainstorming ideas.
