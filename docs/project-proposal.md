@@ -28,3 +28,9 @@ Applying for a credit card requires customers to provide different types of info
 
 //Project Goal
 My goal is to create a program that helps organize credit card applications, and it will contain data structures, searching, and sorting.
+
+//Project domain
+Business management
+
+//Project value
+The system makes it easier to manage applications and keep track of their progress 
